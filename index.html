@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RØv3r projects by Justin</title>
+
+    <!-- Forceer donker status/URL bar in Safari (incl. iOS 26 beta) -->
+    <meta name="theme-color" content="#0d0a09" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#0d0a09">
+
+    <!-- Voor “Add to Home Screen”/standalone -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/Rover Projects Logo White.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/styles.css"/>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+
+<!-- navigation -->
+<header class="site-header">
+    <nav class="container nav">
+        <a href="/" class="nav-left">
+            <img src="assets/Rover Projects Logo Dark.png" alt="Rover Projects by Justin" class="brand-logo"/>
+        </a>
+
+        <div class="nav-right desktop-only">
+            <a class="link" href="#timeline">Timeline</a>
+            <a class="link" href="#projects">Projects</a>
+            <a class="link" href="#contact">Contact</a>
+            <a class="link" href="https://www.instagram.com/justin_gyv?igsh=aXk5eHJlM2dkMWtl&utm_source=qr"
+         target="_blank" rel="noreferrer"> <i class="fa-brands fa-instagram"></i>
+        </a>
+    </a> <a class="link" href="https://www.linkedin.com/in/justingoyvaerts/" target="_blank"
+            rel="noreferrer"><i class="fa-brands fa-linkedin"></i></a> </span>
+
+            <a class="btn" href="assets/CV_JustinGoyvaerts_2026.pdf" target="_blank" rel="noreferrer">
+                <i data-lucide="download" class="icon"></i><span>CV</span>
+            </a>
+        </div>
+
+        <button id="navToggle" class="hamburger mobile-only" aria-expanded="false" aria-controls="drawer"
+                aria-label="Open menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+    </nav>
+</header>
+
+<!-- Right drawer + backdrop -->
+<aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-header">
+        <h2 id="drawerTitle" class="sr-only">Navigatie</h2>
+        <button id="drawerClose" class="icon-btn" aria-label="Sluit menu">✕</button>
+    </div>
+    <nav class="drawer-links">
+        <a class="m-link" href="#projects">Projecten</a>
+        <a class="m-link" href="#timeline">Timeline</a>
+        <a class="m-link" href="#contact">Contact</a>
+        <a class="btn m-btn" href="assets/CV_JustinGoyvaerts_2026.pdf" target="_blank" rel="noreferrer">
+            <i data-lucide="download" class="icon"></i><span>Download CV</span>
+        </a>
+<span><a class="link" href="https://www.instagram.com/justin_gyv?igsh=aXk5eHJlM2dkMWtl&utm_source=qr"
+         target="_blank" rel="noreferrer"> <i class="fa-brands fa-instagram"></i>
+        </a>
+    </a> <a class="link" href="https://www.linkedin.com/in/justingoyvaerts/" target="_blank"
+            rel="noreferrer"><i class="fa-brands fa-linkedin"></i></a> </span>
+
+    </nav>
+</aside>
+<div id="backdrop" class="backdrop" hidden></div>
+<main>
+    <!-- HERO -->
+    <section class="container grid hero reveal mt-24 mb-16">
+        <div class="hero-visual"></div>
+        <div class="card empty-card">
+            <div class="card-content">
+                <div class="row gap-8 wrap mb-16">
+                    <span class="badge badge-accent">Open to work</span>
+                    <span class="badge badge-outline">Freelance</span>
+                </div>
+                <h1 class="h1">
+                    Hello! I'm Justin.<br/>
+                    a freelance videographer and creative based in Belgium.
+                </h1>
+                <p class="muted mt-16 maxw-2">
+                    I love to create! 
+                </p>
+                <div class="row gap-12 mt-24 wrap">
+                    <a href="#projects" class="btn btn-lg btn-outline">
+                        My Projects
+                        <i data-lucide="arrow-right" class="icon"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-lg btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card meta-card">
+            <div class="card-content">
+                <div class="col gap-12">
+                    <div class="row gap-8 center  text-sm">
+                        <i data-lucide="map-pin" class="icon"></i> Itegem, Antwerp, Belgium
+                    </div>
+                    <div class="row gap-8 center  text-sm">
+                        <i data-lucide="cake" class="icon"></i> August 28 2005
+                    </div>
+                    <div class="row gap-8 center  text-sm">
+                        <i data-lucide="calendar" class="icon"></i> Active sincs 2025
+                    </div>
+                </div>
+                <div class="col gap-12 mt-16">
+                    <a class="row gap-8 link" href="mailto:justin.goyvaerts@gmail.com">
+                        <i data-lucide="mail" class="icon"></i> justin.goyvaerts@gmail.com
+                    </a>
+                    <div class="row gap-8 text-sm">
+                        <i data-lucide="phone" class="icon"></i> +32 493 30 09 70
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="container grid skills reveal background-accent mt-24 mb-16">
+        <div class="card empty-card">
+            <div class="card-content">
+                <h2 class="h2">Skills</h2>
+            </div>
+        </div>
+        <div class="card empty-card">
+            <div class="card-content">
+                <div class="chips">
+                    <span class="chip">Final Cut Pro</span>
+                    <span class="chip">Pixelmator Pro</span>
+                    <span class="chip">Affinity</span>
+                    <span class="chip">Adobe Premiere Pro</span>
+                    <span class="chip">After Effects</span>
+                    <span class="chip">Photoshop</span>
+                    <span class="chip">Illustrator</span>
+                    <span class="chip">InDesign</span>
+                    <span class="chip">Camera</span>
+                    <span class="chip">Storyboarding</span>
+                    <span class="chip">Figma</span>
+                    <span class="chip">Blender</span>
+                    <span class="chip">Social Video</span>
+                    <span class="chip">Art</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="container grid about reveal mt-24 mb-16 ">
+        <div class="card empty-card">
+            <div class="card-content">
+                <h1 class="h1">Who am I?</h1>
+                <p>
+                    My passion for film came from movies and tv shows at first, 
+                    but after I had an amazing opportunity to help film at the big Tomorrowland, 
+                    it opened my eyes to what kind of creator I want to be. 
+                    I want to create content that evokes emotion.
+
+              </p>
+                <p class="muted">
+                    Over the years I’ve refined my “creator skills”. 
+                    I have extensive experience with the Adobe Creative Suite, though nowadays I find my best work is done using Final Cut Pro, Pixelmator Pro, and Affinity. (I can also use Davinci Resolve but only the free version 😔)
+                    In short, I am constantly experimenting with new techniques and tools to take my skills to the next level. My ambition is to continue to grow and challenge myself within the ever-growing media landscape.
+
+                </p>
+                <p class="muted">
+                I am always open to new creative challenges! Do you have a great project or an idea that needs to take shape? Let me know, I'm happy to think along with you!
+                </p>
+
+                <h1 class="h1 right"> <span> Why Rover?</h1>
+                     <p class="muted right">
+                        I like the name :)            
+                    </p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <img src="assets/RVR00712 2.jpg" alt="Portret Justin Goyvaerts" class="about-photo top"/>
+            </div>
+
+            <div class="card-content">
+                <h2 class="h2">Highlights</h2>
+                <ul class="list">
+                    <li>Internship Technopolis</li>
+                    <li>Internship Comic Con Group</li>
+                    <li>2 years Handycam operator at Tomorrowland (Freedom Stage)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="timeline-section reveal">
+
+        <div class="row between center mb-16 t-title">
+            <h2 class="h2 timeline-header">Job Experience</h2>
+            <div class="row gap-8 timeline-header">
+                <button class="btn btn-outline btn-icon" id="tlPrev" aria-label="Scroll left">‹</button>
+                <button class="btn btn-outline btn-icon" id="tlNext" aria-label="Scroll right">›</button>
+            </div>
+        </div>
+        <div class="timeline-inner">
+
+            <div class="timeline-wrap" id="timelineWrap" tabindex="0" aria-label="Werkervaring tijdlijn">
+
+                <article class="t-item" data-year="2026">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">July 2026</span>
+                        </div>
+                        <h3 class="t-role">Handycam Operator</h3>
+                        <p class="t-org">Tomorrowland Freedom Stage</p>
+                    </div>
+                </article>
+
+
+                <article class="t-item" data-year="2026">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">April 2026 - June 2026</span>
+                           <!-- <span class="badge badge-accent">Actief</span> -->
+                        </div>
+                        <h3 class="t-role">Offer & Media Intern</h3>
+                        <p class="t-org">Technopolis</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2026">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">January 2026 - March 2026</span>
+                        </div>
+                        <h3 class="t-role">Content Creation Intern</h3>
+                        <p class="t-org">Comic Con Group</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">October 2025 - June 2026</span>
+                        </div>
+                        <h3 class="t-role">Communication Manager</h3>
+                        <p class="t-org">Student Counsil Media & Communication Thomas More</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">June 2025 - September 2026</span>
+                        </div>
+                        <h3 class="t-role">Cashier</h3>
+                        <p class="t-org">Delhaize Heultje</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">January 2025 - January 2026</span>
+                        </div>
+                        <h3 class="t-role">Maintenance worker</h3>
+                        <p class="t-org">Factory for Piu</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">October 2025</span>
+                        </div>
+                        <h3 class="t-role">Social Media Assistant</h3>
+                        <p class="t-org">Comic Con Brussels</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">July 2025</span>
+                        </div>
+                        <h3 class="t-role">Handycam Operator</h3>
+                        <p class="t-org">Tomorrowland Freedom Stage</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">July 2025 - August 2025</span>
+                        </div>
+                        <h3 class="t-role">Hospitality Crew Member</h3>
+                        <p class="t-org">Q Beachhouse</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2025">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">May 2025</span>
+                        </div>
+                        <h3 class="t-role">Director · Editor</h3>
+                        <p class="t-org">Thomas More OncoFITT</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2024">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">July 2024</span>
+                        </div>
+                        <h3 class="t-role">Administration</h3>
+                        <p class="t-org">DHL Pharma Boortmeerbeek</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2023">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">August 2023 - September 2023</span>
+                        </div>
+                        <h3 class="t-role">Logistics</h3>
+                        <p class="t-org">WZC Heilige Familie Heist op den Berg</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2022">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">November 2022 - August 2024</span>
+                        </div>
+                        <h3 class="t-role">Hospitality Crew Member</h3>
+                        <p class="t-org">Boshuis Hallaar</p>
+                    </div>
+                </article>
+
+                <article class="t-item" data-year="2021">
+                    <div class="t-dot"></div>
+                    <div class="t-card">
+                        <div class="t-meta">
+                            <span class="t-year">July 2021 - January 2022</span>
+                        </div>
+                        <h3 class="t-role">Catering</h3>
+                        <p class="t-org">Delhaize Heist op den Berg</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <div>
+        <section id="projects" class="container reveal">
+            <div class="visual"></div>
+
+            <div class="row between mb-16">
+                <div>
+                    <h1 class="h1">Projects</h1>
+                    <p class="muted">A nice mix of concepts, video & graphic design</p>
+                </div>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Comic Con Brussels -->
+                <article class="card reveal" data-delay="0">
+                    <img src="assets/CCB%20Logo.jpeg" alt="Comic Con Brussels" class="project-thumb"/>
+
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="camera" class="icon"></i></div>
+                                <h3 class="h3">Comic Con Brussels</h3>
+                            </div>
+                            <span class="badge badge-outline">2025</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Social Media Assistant</p>
+                        <p class="text-sm">
+                            Social media interviews with guests & cosplayers for Comic Con Brussel, October 25 & 26 2025.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Camera</span>
+                            <span class="chip">Event</span>
+                            <span class="chip">Social Media</span>
+                            <span class="chip">Live</span>
+
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://drive.google.com/drive/folders/1NzeHLIsXiqlc9JEEUp26lMKzoDGXpIPZ?usp=sharing"
+                               target="_blank" rel="noreferrer">
+                                Instagram <i data-lucide="instagram" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Zoo Beyond -->
+                <article class="card reveal" data-delay="50">
+                    <img src="assets/Thumbnails-1.png" alt="Zoo Beyond" class="project-thumb"/>
+
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="rocket" class="icon"></i></div>
+                                <h3 class="h3">Zoo Beyond</h3>
+                            </div>
+                            <span class="badge badge-outline">2025</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Concept · Design</p>
+                        <p class="text-sm">
+                            Innovative concept for ZOO Antwerpen: night en aquatic animals in AR throughout the park.
+                            Aimed for adults aged 18–25.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Concept</span>
+                            <span class="chip">AR</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://www.instagram.com/comicconbrussels/"
+                               target="_blank" rel="noreferrer">
+                                PDF <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tomorrowland -->
+                <article class="card reveal" data-delay="100">
+                    <img src="assets/Thumbnails-5.png" alt="Tomorrowland" class="project-thumb"/>
+
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="camera" class="icon"></i></div>
+                                <h3 class="h3">Tomorrowland Freedom Stage <small>CREW</small></h3>
+                            </div>
+                            <span class="badge badge-outline">2025</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Handycam Operator</p>
+                        <p class="text-sm">
+                            Camera work at Freedom Stage for EMG/Gravity Media & CK-Productions. Teamwork in
+                            high-pressure
+                            environment.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Live</span>
+                            <span class="chip">Camera</span>
+                            <span class="chip">Festival</span>
+                            <span class="chip">Event</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://youtu.be/ryIz5jiT6Pc?si=s4bcCo-yU2GW3xi9&t=596"
+                               target="_blank" rel="noreferrer">
+                                Aftermovie <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- OncoFITT -->
+                <article class="card reveal" data-delay="0">
+                    <img src="assets/Thumbnails-3.png" alt="OncoFITT" class="project-thumb"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="film" class="icon"></i></div>
+                                <h3 class="h3">OncoFITT Promo Video</h3>
+                            </div>
+                            <span class="badge badge-outline">2025</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Director · Editor</p>
+                        <p class="text-sm">
+                            Video for trainingsprogram for (ex-) cancerpatients. Focus on storytelling
+                            &
+                            call to action.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Director</span>
+                            <span class="chip">Edit</span>
+                            <span class="chip">Camera</span>
+                            <span class="chip">Healthcare</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline" href="https://youtu.be/-9qAGA5T9SA?si=Ov0uzCJCjRAWfSye"
+                               target="_blank" rel="noreferrer">
+                                Video <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Rommy -->
+                <article class="card reveal" data-delay="50">
+                    <img src="assets/Thumbnails-2.png" alt="Rommy" class="project-thumb"/>
+
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="rocket" class="icon"></i></div>
+                                <h3 class="h3">Rommy</h3>
+                            </div>
+                            <span class="badge badge-outline">2025</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Concept · Design</p>
+                        <p class="text-sm">
+                            AR guide for De Roma concert hall that offers visitors an interactive experience with storytelling & navigation.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Concept</span>
+                            <span class="chip">AR</span>
+                            <span class="chip">Culture</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://drive.google.com/drive/folders/19BQpQ2QcTemEikUwgr_l9JhxnMG-7dsp?usp=sharing"
+                               target="_blank" rel="noreferrer">
+                                PDF <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- San Francisco Magazine -->
+                <article class="card reveal" data-delay="100">
+                    <img src="assets/Thumbnails-4.png" alt="San Fransisco" class="project-thumb"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="layers" class="icon"></i></div>
+                                <h3 class="h3">San Francisco Magazine</h3>
+                            </div>
+                            <span class="badge badge-outline">2024</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Concept · Layout · Design</p>
+                        <p class="text-sm">
+                            Magazine-project met focus op typografie, beeldcompositie en storytelling in een stedelijke
+                            context.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Design</span>
+                            <span class="chip">Layout</span>
+                            <span class="chip">Print</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://drive.google.com/drive/folders/1VCFS8_D0D4GqpXX85t2OA0XGwwIwgv5W?usp=sharing"
+                               target="_blank" rel="noreferrer">
+                                PDF <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Run to The Hills -->
+                <article class="card reveal" data-delay="0">
+                    <img src="assets/Thumbnails-9.png" alt="Run to The Hills" class="project-thumb top"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="layers" class="icon"></i></div>
+                                <h3 class="h3">Run to The Hills</h3>
+                            </div>
+                            <span class="badge badge-outline">2024</span>
+                        </div>
+                        <p class="muted text-sm mb-8">UI · Graphics · Art</p>
+                        <p class="text-sm">
+                            Een spel dat 2D en 3D combineert waarbij jij als kampeerder in veiligheid moet komen voor de
+                            storm.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Game</span>
+                            <span class="chip">Concept</span>
+                            <span class="chip">Art</span>
+                            <span class="chip">Design</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://vikkever.itch.io/brackeys24"
+                               target="_blank" rel="noreferrer">
+                                Game <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Boulevard Bizarre -->
+                <article class="card reveal" data-delay="50">
+                    <img src="assets/Thumbnails-6.png" alt="Boulevard Bizarre" class="project-thumb"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="film" class="icon"></i></div>
+                                <h3 class="h3">Boulevard Bizarre</h3>
+                            </div>
+                            <span class="badge badge-outline">2024</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Concept · Editor · Design</p>
+                        <p class="text-sm">
+                            Project voor productiehuis Xinix waar Camille Vanuxem uitdagingen accepteerd van
+                            verschillende
+                            subculturen.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Concept</span>
+                            <span class="chip">Video</span>
+                            <span class="chip">Blender</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline" href="https://www.youtube.com/watch?v=rMx4lvIjuSg"
+                               target="_blank" rel="noreferrer">
+                                Video <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                            <a class="btn btn-sm btn-outline" href="https://youtu.be/RZ-vEjB20Ss" target="_blank"
+                               rel="noreferrer">
+                                Convention <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                            <a class="btn btn-sm btn-outline"
+                               href="https://drive.google.com/drive/folders/1cAocn94eZuz0VLduzAsfTRtyq0caQz2q?usp=sharing"
+                               target="_blank" rel="noreferrer">
+                                PDF <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sorry for the Inconvenience -->
+                <article class="card reveal" data-delay="100">
+                    <img src="assets/Thumbnails-10.jpg.png" alt="Sorry for the Inconvenience" class="project-thumb"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="layers" class="icon"></i></div>
+                                <h3 class="h3">Sorry for the Inconvenience</h3>
+                            </div>
+                            <span class="badge badge-outline">2024</span>
+                        </div>
+                        <p class="muted text-sm mb-8">UI · Graphics · Art</p>
+                        <p class="text-sm">
+                            Een topdown spel over een onderzoeker die naar een verre planeet is gestuurd om de planeet
+                            te
+                            bestuderen. Gemaakt in 3 dagen.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Game</span>
+                            <span class="chip">Concept</span>
+                            <span class="chip">Art</span>
+                            <span class="chip">Design</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://vikkever.itch.io/sorry-for-the-inconvenience"
+                               target="_blank" rel="noreferrer">
+                                Game <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ocean's Gate -->
+                <article class="card reveal" data-delay="0">
+                    <img src="assets/Thumbnails-8.png" alt="Ocean's Gate" class="project-thumb top"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="layers" class="icon"></i></div>
+                                <h3 class="h3">Ocean's Gate</h3>
+                            </div>
+                            <span class="badge badge-outline">2023</span>
+                        </div>
+                        <p class="muted text-sm mb-8">UI · Graphics · Art</p>
+                        <p class="text-sm">
+                            Een spel waarin je duikt voor schatten om betere uitrusting te krijgen en verder duikt voor
+                            meer schatten.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Game</span>
+                            <span class="chip">Concept</span>
+                            <span class="chip">Art</span>
+                            <span class="chip">Design</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://vikkever.itch.io/ocean-gate"
+                               target="_blank" rel="noreferrer">
+                                Game <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Hardwoods -->
+                <article class="card reveal" data-delay="50">
+                    <img src="assets/Thumbnails-7.png" alt="Hardwoods" class="project-thumb"/>
+                    <div class="card-content col">
+                        <div class="row between center mb-12">
+                            <div class="row gap-8 center">
+                                <div><i data-lucide="layers" class="icon"></i></div>
+                                <h3 class="h3">Hardwoods</h3>
+                            </div>
+                            <span class="badge badge-outline">2023</span>
+                        </div>
+                        <p class="muted text-sm mb-8">Concept · Webdesign · Director</p>
+                        <p class="text-sm">
+                            GIP Eindwerk 6 MultiMedia bij Technische Scholen Mechelen.
+                            Kleine product brand website met foto, video en animatie.
+                        </p>
+                        <div class="chips mt-16">
+                            <span class="chip">Concept</span>
+                            <span class="chip">Web</span>
+                            <span class="chip">Branding</span>
+                            <span class="chip">Video</span>
+                            <span class="chip">Animation</span>
+                        </div>
+                        <div class="row gap-8 mt-16 wrap">
+                            <a class="btn btn-sm btn-outline"
+                               href="https://justingoyvaerts.github.io/hardwoods-website/"
+                               target="_blank" rel="noreferrer">
+                                Site <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                            <a class="btn btn-sm btn-outline" href="https://youtu.be/Rlds-CzP0hw?si=wFuNoAk47_193rSs"
+                               target="_blank" rel="noreferrer">
+                                Kortfilm <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                            <a class="btn btn-sm btn-outline" href="https://youtu.be/0vjOr_0Bcws" target="_blank"
+                               rel="noreferrer">
+                                Animatie <i data-lucide="external-link" class="icon"></i></a>
+                            <a class="btn btn-sm btn-outline"
+                               href="https://drive.google.com/drive/folders/1htjYZUCAWofq6SdQ3n1C2LvClZFN0Wo2?usp=sharing"
+                               target="_blank" rel="noreferrer">
+                                PDF <i data-lucide="external-link" class="icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container grid contact reveal">
+        <div class="card">
+            <div class="card-content">
+                <h2 class="h2">Collab?</h2>
+                <div class="col gap-12 mt-16">
+                    <p class="muted mt-8">Teamwork makes the dream work!</p>
+                    <a class="row gap-8 link" href="mailto:justin.goyvaerts@gmail.com">
+                        <i data-lucide="mail" class="icon"></i> justin.goyvaerts@gmail.com
+                    </a>
+                  <a class="link" href="https://www.instagram.com/justin_gyv?igsh=aXk5eHJlM2dkMWtl&utm_source=qr"
+         target="_blank" rel="noreferrer"> <i class="fa-brands fa-instagram"></i>  Instagram
+        </a>
+    </a> <a class="link" href="https://www.linkedin.com/in/justingoyvaerts/" target="_blank"
+            rel="noreferrer"><i class="fa-brands fa-linkedin"></i>  Linked In</a> 
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3 class="h3">Quick pitch</h3>
+                <p class="muted text-sm mt-8">
+                    I’m available for freelance work in video production—including directing, camera work, and editing—as well as event content and visual branding.
+                </p>
+                <div class="row gap-12 mt-16 wrap">
+                    <a class="btn btn-outline" href="assets/CV_JustinGoyvaerts_2026.pdf" target="_blank"
+                       rel="noreferrer">
+                        <i data-lucide="download" class="icon"></i>
+                        <span>Download CV</span>
+                    </a>
+                    <a class="btn btn-outline" href="#projects">Show Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container row between center wrap gap-12">
+        <span>© <span id="year"></span> Justin Goyvaerts. All Rights Reserved</span>
+        <div class="row gap-12">
+            <a class="link" href="https://www.instagram.com/justin_gyv?igsh=aXk5eHJlM2dkMWtl&utm_source=qr"
+               target="_blank" rel="noreferrer">Instagram</a>
+            <a class="link" href="https://youtube.com/@justin_gyv?si=SSPHFEWTDJ7yNhKh" target="_blank" rel="noreferrer">YouTube</a>
+            <a class="link" href="https://www.linkedin.com/in/justingoyvaerts/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+    </div>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+    lucide.createIcons();
+    const year = document.getElementById('year');
+    year.textContent = new Date().getFullYear();
+</script>
+
+<script>
+    (function () {
+        var c = '#0d0a09';
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (!m) {
+            m = document.createElement('meta');
+            m.setAttribute('name', 'theme-color');
+            document.head.appendChild(m);
+        }
+        m.setAttribute('content', c);
+    })();
+</script>
+
+<script src="js/nav.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/btn.js"></script>
+
+</body>
+</html>
